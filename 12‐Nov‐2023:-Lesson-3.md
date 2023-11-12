@@ -102,6 +102,19 @@ We won't need to do all the complex setup, because Codespaces will create a Rail
 
 Have some fun!
 
+## Saving your work
+
+When you create or modify files in a Codespace, you can commit (save) those changes using Git.
+
+`From a terminal prompt enter:`
+`git status `
+`git add .`
+`git commit -m 'saving my work'`
+
+This will save your changes in your Codespace for next time.
+
+## Learning more
+
 * There are many things you can do with a Rails application, including storing data, and interacting with people who use your application. Additional resources for this can be found below:
 
   * [A guide to the Rails Command Line](https://guides.rubyonrails.org/v2.3/command_line.html)
