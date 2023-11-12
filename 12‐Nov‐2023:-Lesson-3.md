@@ -17,7 +17,41 @@ In this lesson we'll work in two different Codespaces to explore:
 
 One of the best (free!) resources for learning the Ruby language is Chris Pine's '[Learn to Program](https://pine.fm/LearnToProgram/chap_00.html)'. We will follow along in that text for a few lessons and give you some time to explore on your own before moving on to Ruby on Rails. This is a great teaching resource, and a great learning resource.
 
-First, let's all create a blank Codespace. Sign in to your GitHub account and navigate to your [Codespaces](https://github.com/codespaces).
+First, let's all create a blank Codespace. 
+
+1. Sign in to your GitHub account and navigate to your [Codespaces](https://github.com/codespaces).
+2. Under 'Explore quick start templates', select 'Use this template' under the Blank quickstart
+3. You will see an 'Explorer' on the left hand pane, a Welcome message, and a Terminal pane at the bottom of the page
+4. We'll just use the Terminal for this lesson, so you can close the Welcome pane and increase the size of the terminal if you like
+5. At the command prompt, type:
+``ruby -v``
+6. Make sure you see a response that shows you a Ruby version (it will likely be 3.x.x)
+
+You're ready to program in Ruby! Most Linux distributions come pre-packaged with Ruby.
+
+Let's work through a few lessons from The Ruby Course, by Nichaolas Johnson.
+
+Some great resources for Ruby are listed in that book, here are a few more:
+* [Ruby Cheatsheet](https://github.com/ThibaultJanBeyer/cheatsheets/blob/master/Ruby-Cheatsheet.md)
+* [Nicholas Johnson - The Ruby Course](https://nicholasjohnson.com/ruby/)
+
+## Introduction to Ruby
+
+We won't start by creating files, we'll just work the Ruby environment in your codespace.
+
+* Start by typing the Interactie RuBy command at your shell command prompt:
+`irb`
+* Practice exiting irb, and starting it again (this will come in handy!). To exit irb and return to your shell command prompt enter:
+`Ctrl-D`
+
+
+
+
+
+
+
+
+
 
 
 
