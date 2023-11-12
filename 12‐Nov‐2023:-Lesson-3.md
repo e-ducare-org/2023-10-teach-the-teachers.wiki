@@ -104,10 +104,10 @@ Have some fun!
 
 * There are many things you can do with a Rails application, including storing data, and interacting with people who use your application. Additional resources for this can be found below:
 
-  ** [A guide to the Rails Command Line](https://guides.rubyonrails.org/v2.3/command_line.html)
-  ** [Ruby on Rails](https://rubyonrails.org/)
-  ** [Getting Started with Rails](https://guides.rubyonrails.org/getting_started.html)
-  ** [Free Programming Books - Ruby on Rails](https://github.com/EbookFoundation/free-programming-books/blob/main/books/free-programming-books-langs.md#ruby-on-rails)
+  * [A guide to the Rails Command Line](https://guides.rubyonrails.org/v2.3/command_line.html)
+  * [Ruby on Rails](https://rubyonrails.org/)
+  * [Getting Started with Rails](https://guides.rubyonrails.org/getting_started.html)
+  * [Free Programming Books - Ruby on Rails](https://github.com/EbookFoundation/free-programming-books/blob/main/books/free-programming-books-langs.md#ruby-on-rails)
 
 * Remember, when you see all the setup work in these guides, that has been taken care of with the Rails Codespaces Template, or you can use a blank Codespaces template and work through the setup on your own to create your Rails environment 'from scratch.
 
