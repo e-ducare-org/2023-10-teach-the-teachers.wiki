@@ -93,11 +93,17 @@ We won't need to do all the complex setup, because Codespaces will create a Rail
 * Notice the page is named 'index.html.erb' - that means any Ruby embedded in the page will be processed before it it rendered. Let's try it. Add some Ruby to the 'index.html.erb' page and refresh the view:
 
    `<p class="small">`
+
       `Edit <code>app/views/hello/index.html.erb</code> and see changes live!`
+
       `<p>`
+
         `<p>Today is <%= Date.today %>.  Have a great day! </p>`
+
         `<p>By the way, today is <%= Date::DAYNAMES[Date.today.wday] %>.</p>`
+
       `</p>  `
+
     `</p>`
 
 Have some fun!
@@ -106,9 +112,12 @@ Have some fun!
 
 When you create or modify files in a Codespace, you can commit (save) those changes using Git.
 
-`From a terminal prompt enter:`
+* From a terminal prompt enter:
+
 `git status `
+
 `git add .`
+
 `git commit -m 'saving my work'`
 
 This will save your changes in your Codespace for next time.
