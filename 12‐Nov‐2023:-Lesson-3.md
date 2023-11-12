@@ -29,20 +29,51 @@ First, let's all create a blank Codespace.
 
 You're ready to program in Ruby! Most Linux distributions come pre-packaged with Ruby.
 
-Let's work through a few lessons from The Ruby Course, by Nichaolas Johnson.
-
 Some great resources for Ruby are listed in that book, here are a few more:
 * [Ruby Cheatsheet](https://github.com/ThibaultJanBeyer/cheatsheets/blob/master/Ruby-Cheatsheet.md)
 * [Nicholas Johnson - The Ruby Course](https://nicholasjohnson.com/ruby/)
 
-## Introduction to Ruby
+In this introduction we will work through a few lessons from The Ruby Course, by Nichaolas Johnson.
+
+Let's code!
 
 We won't start by creating files, we'll just work the Ruby environment in your codespace.
 
-* Start by typing the Interactie RuBy command at your shell command prompt:
+* Start by typing the Interactive RuBy command at your shell command prompt:
+
 `irb`
 * Practice exiting irb, and starting it again (this will come in handy!). To exit irb and return to your shell command prompt enter:
+
 `Ctrl-D`
+* Get back into your Interactive RuBy environment, and type:
+
+`puts "Hello Ruby!"`
+
+* Try a few variable assignments and try to create a hello message with your name. For example:
+
+`my_name = "Paula"`
+`puts "Hello " + my_name`
+
+* You can see in the example above that we can the `+` operator is used to concatenate strings, and that strings are characters surrounded with double quotes. 
+
+* Of course, the `+` operator, and others, apply to numbers as well. Try some of the exercises from the section on 'Integers', for example:
+
+`  1 + 2`
+    `=> 3`
+
+  `5 - 1`
+    `=> 4`
+
+  `3 * 4`
+    `=> 12`
+
+  `4 / 2`
+    `=> 2`
+
+
+
+
+## Introduction to Ruby on Rails
 
 
 
