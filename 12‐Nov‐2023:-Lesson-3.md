@@ -15,7 +15,7 @@ In this lesson we'll work in two different Codespaces to explore:
 
 ## Introduction to Ruby
 
-One of the best (free!) resources for learning the Ruby language is Chris Pine's '[Learn to Program](https://pine.fm/LearnToProgram/chap_00.html)'. We will follow along in that text for a few lessons and give you some time to explore on your own before moving on to Ruby on Rails. This is a great teaching resource, and a great learning resource.
+One of the best (free!) resources for learning the Ruby language is Chris Pine's '[Learn to Program](https://pine.fm/LearnToProgram/chap_00.html)'; another is [Nicholas Johnson's - The Ruby Course](https://nicholasjohnson.com/ruby/). We will follow along in that text for a few lessons and give you some time to explore on your own before moving on to Ruby on Rails. These are both great teaching resources, and great learning resources.
 
 First, let's all create a blank Codespace. 
 
@@ -58,7 +58,7 @@ We won't start by creating files, we'll just work the Ruby environment in your c
 
 * Of course, the `+` operator, and others, apply to numbers as well. Try some of the exercises from the section on 'Integers', for example:
 
-`  1 + 2`
+  `1 + 2`
     `=> 3`
 
   `5 - 1`
@@ -70,11 +70,41 @@ We won't start by creating files, we'll just work the Ruby environment in your c
   `4 / 2`
     `=> 2`
 
+* Ruby also has iterators that allow you to repeat blocks of code. For example, try:
 
+`10.times { puts "hello" }`
+
+Now that you've worked through some simple examples, let's do an exercise from the book, or have a look at some [Ruby examples from this repository](https://github.com/PaulaPaul/2015-07-ruby-intro) for ideas.
 
 
 ## Introduction to Ruby on Rails
 
+The command line is great, but let's build a real web application. For that we will use a framework that incorporates Ruby, called Ruby on Rails.
+
+There is a terrific overview of the [Ruby on Rails framework in this cheatsheet](https://gist.github.com/mdang/95b4f54cadf12e7e0415).
+
+We won't need to do all the complex setup, because Codespaces will create a Rails application for us!
+
+* First, shut down your ruby Codespace, going back to your [Codespaces](https://github.com/codespaces) list and stop your codespace (it will be listed under 'Created from a Template'.
+* Now, from the Codespaces templates list, click on '**see all**' under the templates list and select the "Ruby on Rails" template.
+* Wait for your first Rails app to appear!
+* Now, you can use some of your HTML and CSS skills to customize the home page. Make it your own!
+* Notice the page is named 'index.html.erb' - that means any Ruby embedded in the page will be processed before it it rendered. Let's try it. Add some Ruby to the 'index.html.erb' page and refresh the view:
+
+   `<p class="small">`
+      `Edit <code>app/views/hello/index.html.erb</code> and see changes live!`
+      `<p>`
+        `<p>Today is <%= Date.today %>.  Have a great day! </p>`
+        `<p>By the way, today is <%= Date::DAYNAMES[Date.today.wday] %>.</p>`
+      `</p>  `
+    `</p>`
+
+Have some fun!
+
+* There are many things you can do with a Rails application, including storing data, and interacting with people who use your application. Additional resources for this can be found below:
+
+[A guide to the Rails Command Line](https://guides.rubyonrails.org/v2.3/command_line.html)
+[Ruby on Rails](https://rubyonrails.org/)
 
 
 
