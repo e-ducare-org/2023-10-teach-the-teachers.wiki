@@ -4,7 +4,7 @@
 
 When students ask me 'what programming language should I learn?' there are multiple ways to answer the question.
 * If the student simply wants to learn how to program and has not programmed before, I suggest learning [Ruby](https://www.ruby-lang.org/) and [Ruby on Rails](https://rubyonrails.org/). Ruby is a very simple and clean programming language that does not have complex syntax or punctuation; this allows student to understand programming concepts without syntax getting in the way.
-* If the sudent has some basic knowledge of programming and is interested in learning a language as a way to find a career in programming, I suggest JavaScript with [Node.js](https://nodejs.org/en/learn), and Python with [Python](https://flask.palletsprojects.com/en/3.0.x/). 
+* If the sudent has some basic knowledge of programming and is interested in learning a language as a way to find a career in programming, I suggest JavaScript with [Node.js](https://nodejs.org/en/learn), and Python with [Flask](https://flask.palletsprojects.com/en/3.0.x/). 
 
 GitHub Codespaces provide free programming environments for all these languages!
 
